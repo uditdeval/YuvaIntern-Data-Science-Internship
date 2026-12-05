@@ -9,8 +9,8 @@ datasets, reports, analysis and learning outcomes.
 
 | Week | Project | Status |
 |---|---|---|
-| Week 01 | Data Collection and Cleaning | In Progress |
-| Week 02 | To be updated | Pending |
+| Week 01 | Data Collection and Cleaning | Complete |
+| Week 02 | To be updated | Complete |
 | Week 03 | To be updated | Pending |
 | Week 04 | To be updated | Pending |
 | Week 05 | To be updated | Pending |
