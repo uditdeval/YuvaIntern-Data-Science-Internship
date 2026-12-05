@@ -11,7 +11,7 @@ datasets, reports, analysis and learning outcomes.
 |---|---|---|
 | Week 01 | Data Collection and Cleaning | Complete |
 | Week 02 | To be updated | Complete |
-| Week 03 | To be updated | Pending |
+| Week 03 | To be updated | Complete |
 | Week 04 | To be updated | Pending |
 | Week 05 | To be updated | Pending |
 | Week 06 | To be updated | Pending |
