@@ -1,0 +1,15 @@
+WEEK 3 — MODEL EVALUATION SUMMARY
+=================================
+Raw observations: 1,096 daily rows
+Training observations after feature warm-up: 977
+Holdout observations: 91 (2024-10-02 to 2024-12-31)
+Best Random Forest parameters: {'max_depth': 8, 'min_samples_leaf': 2, 'n_estimators': 400}
+
+                            MAE    RMSE  MAPE (%)     R2
+Ridge regression         29.179  37.392     5.981  0.892
+Hist. gradient boosting  30.123  38.896     6.167  0.883
+Random forest (tuned)    34.442  43.993     7.019  0.850
+Seasonal naive (lag 7)   54.637  68.258    11.102  0.639
+
+Best model by MAE: Ridge regression
+Data note: target and covariates are synthetic, not carrier operational data.
